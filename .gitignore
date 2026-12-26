@@ -1,0 +1,17 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.RData
+*.rdata
+*.rda
+*.rds
+.Renviron
+.env*
+.DS_Store
+Thumbs.db
+rsconnect/
+private/
+data/raw/
+*.zip
+*.log
